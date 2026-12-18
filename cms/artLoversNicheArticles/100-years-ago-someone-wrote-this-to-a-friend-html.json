@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-21",
+  "niche": {
+    "featured": {
+      "alt": "Joan with a new landscape by Robert Ward Van Boskerck.",
+      "caption": "Joan with a new landscape by Robert Ward Van Boskerck.",
+      "ratio": 0.75,
+      "src": "https://img.bedfordfineartgallery.com/cms-uploads/2026/12/1797617806549-0ba48807-art-lovers-niche-26-12-18.jpg"
+    },
+    "firstFirst": "Best wishes.",
+    "firstHeading": "A century later, the sentiment hasn't changed: we're wishing the best of things for you.",
+    "firstSecond": "Merry Christmas!",
+    "listing": {
+      "alt": "1926 postcard sent to a friend.",
+      "ratio": 1,
+      "src": "https://img.bedfordfineartgallery.com/cms-uploads/2026/12/1797615490294-62feb48e-christmas-card-1.jpg"
+    },
+    "opening": {
+      "alt": "A century later, the sentiment hasn't changed: we're wishing the best of things for you.",
+      "caption": "A century later, the sentiment hasn't changed: we're wishing the best of things for you.",
+      "ratio": 1.77777777777778,
+      "src": "https://img.bedfordfineartgallery.com/cms-uploads/2026/12/1797615700453-12a09afe-christmas-card-1.jpg"
+    },
+    "painting1": {
+      "alt": "Andrien-Louis Bruneau Painting - Mice - 19th Century French Fine Art",
+      "caption": "Mice — Andrien-Louis Bruneau",
+      "link": "https://www.bedfordfineartgallery.com/andrien_louis_bruneau_mice.html",
+      "ratio": 1.50769230769231,
+      "src": "https://img.bedfordfineartgallery.com/cms-uploads/img_4074_grid.jpg"
+    },
+    "painting2": {
+      "alt": "Peacefully Quiet  — John Buxton",
+      "caption": "Peacefully Quiet  — John Buxton",
+      "link": "https://www.bedfordfineartgallery.com/john-buxton-peacefully-quiet.html",
+      "ratio": 1.45185185185185,
+      "src": "https://img.bedfordfineartgallery.com/cms-uploads/2026/12/1796855761617-30662caa-buxton-peacefully-quiet-img-2813-zoom-cr.jpg"
+    },
+    "painting3": {
+      "alt": "The Three Brothers — John Henry Dolph",
+      "caption": "The Three Brothers — John Henry Dolph",
+      "link": "https://www.bedfordfineartgallery.com/john-henry-dolph-the-three-brothers.html",
+      "ratio": 1.43065693430657,
+      "src": "https://img.bedfordfineartgallery.com/cms-uploads/2026/10/1792509419549-511c2bb6-dolph-the-three-brothers-img-2752-zoom-cr.jpg"
+    },
+    "painting4": {
+      "alt": "Upper Georges Creek — James C. Groves",
+      "caption": "Upper Georges Creek — James C. Groves",
+      "link": "https://www.bedfordfineartgallery.com/james_c_groves_upper_georges_creek.html",
+      "src": "https://img.bedfordfineartgallery.com/groves_creek_full_a8yy8b.jpg"
+    },
+    "quote": "\"I will honour Christmas in my heart, and try to keep it all the year.\"",
+    "quoteAuthor": "Charles Dickens",
+    "secondFirst": "Below, we're sharing with you a first look at a new Van Boskerck painting, before it appears on our gallery website. An enchanted forest path with beautiful dappled light! Imagine coming home to this every evening.",
+    "secondHeading": "Featured artist: Robert Ward Van Boskerck",
+    "secondSecond": "Not a decoration, but a story that never quite finishes telling itself.",
+    "title": "100 years ago, someone wrote this to a friend."
+  },
+  "nicheFormat": "niche-v7",
+  "preview": "Jerry and Joan share what's new at Bedford Fine Art Gallery and offer a first look at a newly acquired Van Boskerck painting.",
+  "slug": "100-years-ago-someone-wrote-this-to-a-friend-html"
+}
